@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Flash Sale</title>
+</head>
+<body>
+
+<h2>Flash Sale iPhone 15</h2>
+
+<form action="/buy" method="post">
+    Product ID: <input type="number" name="productId"><br>
+    Quantity: <input type="number" name="quantity"><br>
+    <button type="submit">Mua ngay</button>
+</form>
+
+<p th:text="${msg}"></p>
+
+</body>
+</html>
